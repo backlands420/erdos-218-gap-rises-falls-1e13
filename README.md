@@ -40,7 +40,7 @@ G = #{d_{n+1} > d_n}, E = #{d_{n+1} = d_n}, L = #{d_{n+1} < d_n}, so π(x) = G +
   byte-identical; confirmed the tie by Miller–Rabin.
 - Not checked: the other 9,674 chunks were not recomputed by a second program.
 
-Raw chunk files: `chunks_gap13.tgz` (33 MB), in `data/` as two parts; see `DATA.txt`.
+Raw chunk files: `chunks_gap13.tgz` (33 MB), in `data/` as four parts; see `DATA.txt`.
 
 Tools: Claude Opus wrote and ran the programs. No human check is claimed.
 
