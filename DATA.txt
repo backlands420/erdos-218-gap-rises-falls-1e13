@@ -1,0 +1,3 @@
+Raw chunk files (33 MB, shared by the #218/#233/#238 packages) are in data/, split in two parts:
+  cat data/chunks_gap13.tgz.part0 data/chunks_gap13.tgz.part1 > chunks_gap13.tgz
+  sha256 44659dee43ce0bb7a2d8c8206a078e314e844955142cf947d031e4a6c15d9342
